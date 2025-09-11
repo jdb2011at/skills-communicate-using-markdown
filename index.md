@@ -6,3 +6,5 @@
 ###### This is an H6 Header
 
 I added six different types of headers.
+
+![Image of a mountain goat](https://github.com/user-attachments/assets/ad6be268-af41-475e-adec-305804cfe98a)
