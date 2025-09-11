@@ -13,3 +13,7 @@ I added six different types of headers.
 python
 print('This is a mountain goat.')
 ```
+
+- [x] Finish installing packages
+- [x] Finish first GitHub exercise
+- [ ] Finish second GitHub exercise
